@@ -1,0 +1,14 @@
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.AssemblyInfoInputs.cache
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.AssemblyInfo.cs
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.csproj.CoreCompileInputs.cache
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.deps.json
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.dll
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.pdb
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.dll
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\refint\TugasPBO.dll
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.pdb
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\ref\TugasPBO.dll
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.exe
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\bin\Debug\net10.0\TugasPBO.runtimeconfig.json
+C:\Users\ROG\source\repos\TugasPBO\TugasPBO\obj\Debug\net10.0\TugasPBO.genruntimeconfig.cache
